@@ -89,6 +89,16 @@ la ruta `/wol-hq`** (ver abajo).
 
 ---
 
+## 🧪 Tests
+
+```bash
+npm test   # prueba de humo en DEMO_MODE: levanta el server y verifica menú, barras, landing y que no exista el panel de founders
+```
+
+La CI (GitHub Actions) corre estos tests en cada push.
+
+---
+
 ## 🔑 Credenciales de prueba
 
 | Usuario | Contraseña | Rol | Barras |
